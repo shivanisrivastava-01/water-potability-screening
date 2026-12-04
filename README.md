@@ -2,7 +2,7 @@
 
 ES 335 (Machine Learning) course project, IIT Gandhinagar.
 
-**Team:** Lakkamsetti Hasini (26120004), Shivani Srivastava (26120009). This was developed as a two-person course project. This repository is Shivani Srivastava's copy of the project, maintained here so that it can be hosted on her own GitHub Pages.
+**Team:** Lakkamsetti Hasini (26120004), Shivani Srivastava (26120009). 
 
 **Live website:** 
 
