@@ -1,12 +1,12 @@
 # Screening Water Samples for Potability: A Baseline-Driven Classification Study
 
-ES 335 course project.
+ES 335 (Machine Learning) course project, IIT Gandhinagar.
 
-**Team:** Lakkamsetti Hasini (26120004), Shivani Srivastava (26120009)
+**Team:** Lakkamsetti Hasini (26120004), Shivani Srivastava (26120009). This was developed as a two-person course project. This repository is Shivani Srivastava's copy of the project, maintained here so that it can be hosted on her own GitHub Pages.
 
-**Live website:** https://hasinil2780.github.io/water-potability-screening/
+**Live website:** 
 
-**Repository:** https://github.com/HasiniL2780/water-potability-screening
+**Repository:** 
 
 ## Research question
 
@@ -55,6 +55,7 @@ Kaggle "Water Potability" (Kadiwal, A.), https://www.kaggle.com/datasets/adityak
 - Moving the threshold trades one error for the other: the 90%-recall rule catches about 90% of non-potable samples but wrongly flags 242, 215 and 174 potable samples (A, B, C).
 
 Evaluation note: all model and threshold selection used cross-validation on the training part only. In the final notebook, the hold-out test set is scored once after all choices are fixed, and the bootstrap intervals and other test-set summaries reuse those saved predictions. The project was developed iteratively, so treat the test scores as approximate. Cross-validation and test scores agree closely.
+
 ## Repository layout
 
 ```
@@ -73,7 +74,7 @@ requirements.txt, .gitignore
 
 ## Publish on GitHub Pages
 
-Push the repository, then Settings, Pages, Deploy from a branch, `main`, folder `/docs`. All paths are relative and `.nojekyll` is included. After deploying, open the URL in a private window and check: page loads, figures show, no console errors, scenario and model buttons and the threshold slider work. Make sure the repository is accessible to the instructor.
+Push the repository, then Settings, Pages, Deploy from a branch, `main`, folder `/docs`. All paths are relative and `.nojekyll` is included. After deploying, open the URL in a private window and check: page loads, figures show, no console errors, scenario and model buttons and the threshold slider work. Then add the live website and repository links at the top of this README.
 
 ## Limitations
 
