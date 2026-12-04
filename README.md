@@ -4,7 +4,7 @@ ES 335 (Machine Learning) course project, IIT Gandhinagar.
 
 **Team:** Shivani Srivastava (26120009), Lakkamsetti Hasini (26120004) 
 
-**Live website:** 
+**Live website:** https://shivanisrivastava-01.github.io/water-potability-screening/
 
 **Repository:** https://github.com/shivanisrivastava-01/water-potability-screening
 
